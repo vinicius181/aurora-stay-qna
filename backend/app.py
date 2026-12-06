@@ -113,7 +113,7 @@ def answer_with_relevant_chunks():
     {
         "query": "What is the cancellation policy?",
         "k": 3,
-        "model_name": ""gpt-6.1-sol"",
+        "model_name": "gpt-6.1-sol",
         "temperature": 1.0,
         "top_p": 1.0,
         "max_tokens": 512
@@ -129,7 +129,7 @@ def answer_with_relevant_chunks():
     # Extract parameters
     query = data["query"]
     k = data.get("k", 2)
-    model_name = data.get("model_name", ""gpt-6.1-sol"")
+    model_name = data.get("model_name", "gpt-6.1-sol")
     temperature = data.get("temperature", 1.0)
     top_p = data.get("top_p", 1.0)
     max_tokens = data.get("max_tokens", 512)
